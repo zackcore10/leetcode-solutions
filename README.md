@@ -19,4 +19,12 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
+## Array
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/zackcore10/leetcode-solutions/tree/master/0704-binary-search) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/zackcore10/leetcode-solutions/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
