@@ -57,10 +57,12 @@ My LeetCode solutions in Java
 | [0066-plus-one](https://github.com/zackcore10/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/zackcore10/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/zackcore10/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0343-integer-break](https://github.com/zackcore10/leetcode-solutions/tree/master/0343-integer-break) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/zackcore10/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0343-integer-break](https://github.com/zackcore10/leetcode-solutions/tree/master/0343-integer-break) |
 ## Memoization
 |  |
 | ------- |
