@@ -31,6 +31,7 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/zackcore10/leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/zackcore10/leetcode-solutions/tree/master/0007-reverse-integer) |
 | [0070-climbing-stairs](https://github.com/zackcore10/leetcode-solutions/tree/master/0070-climbing-stairs) |
 ## Dynamic Programming
 |  |
