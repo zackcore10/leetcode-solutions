@@ -39,6 +39,7 @@ My LeetCode solutions in Java
 | [0035-search-insert-position](https://github.com/zackcore10/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/zackcore10/leetcode-solutions/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0136-single-number) |
+| [0485-max-consecutive-ones](https://github.com/zackcore10/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/zackcore10/leetcode-solutions/tree/master/0704-binary-search) |
 ## Binary Search
 |  |
