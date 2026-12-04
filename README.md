@@ -23,6 +23,7 @@ My LeetCode solutions in Java
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/zackcore10/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0704-binary-search](https://github.com/zackcore10/leetcode-solutions/tree/master/0704-binary-search) |
 ## Binary Search
 |  |
@@ -62,4 +63,8 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/zackcore10/leetcode-solutions/tree/master/0020-valid-parentheses) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/zackcore10/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
