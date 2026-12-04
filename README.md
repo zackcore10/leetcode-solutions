@@ -17,6 +17,7 @@ My LeetCode solutions in Java
 | [0094-binary-tree-inorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -29,6 +30,7 @@ My LeetCode solutions in Java
 | [0094-binary-tree-inorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 ## Array
 |  |
 | ------- |
@@ -120,4 +122,8 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/zackcore10/leetcode-solutions/tree/master/0402-remove-k-digits) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
