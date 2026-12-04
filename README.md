@@ -6,6 +6,7 @@ My LeetCode solutions in Java
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/zackcore10/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 ## Tree
 |  |
@@ -54,4 +55,9 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/zackcore10/leetcode-solutions/tree/master/0008-string-to-integer-atoi) |
+| [0020-valid-parentheses](https://github.com/zackcore10/leetcode-solutions/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/zackcore10/leetcode-solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
