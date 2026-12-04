@@ -30,6 +30,7 @@ My LeetCode solutions in Java
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/zackcore10/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0070-climbing-stairs](https://github.com/zackcore10/leetcode-solutions/tree/master/0070-climbing-stairs) |
 ## Dynamic Programming
 |  |
@@ -39,4 +40,12 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/zackcore10/leetcode-solutions/tree/master/0070-climbing-stairs) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/zackcore10/leetcode-solutions/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/zackcore10/leetcode-solutions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
