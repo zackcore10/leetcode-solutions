@@ -85,6 +85,7 @@ My LeetCode solutions in Java
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/zackcore10/leetcode-solutions/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/zackcore10/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0344-reverse-string](https://github.com/zackcore10/leetcode-solutions/tree/master/0344-reverse-string) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -94,6 +95,7 @@ My LeetCode solutions in Java
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/zackcore10/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/zackcore10/leetcode-solutions/tree/master/0027-remove-element) |
+| [0344-reverse-string](https://github.com/zackcore10/leetcode-solutions/tree/master/0344-reverse-string) |
 ## Newton's Method
 |  |
 | ------- |
