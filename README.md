@@ -43,6 +43,7 @@ My LeetCode solutions in Java
 | [0136-single-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0136-single-number) |
 | [0485-max-consecutive-ones](https://github.com/zackcore10/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/zackcore10/leetcode-solutions/tree/master/0704-binary-search) |
+| [0867-transpose-matrix](https://github.com/zackcore10/leetcode-solutions/tree/master/0867-transpose-matrix) |
 ## Binary Search
 |  |
 | ------- |
@@ -126,4 +127,12 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
+## Matrix
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/zackcore10/leetcode-solutions/tree/master/0867-transpose-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/zackcore10/leetcode-solutions/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
