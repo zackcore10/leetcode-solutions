@@ -70,6 +70,7 @@ My LeetCode solutions in Java
 | [0343-integer-break](https://github.com/zackcore10/leetcode-solutions/tree/master/0343-integer-break) |
 | [2235-add-two-integers](https://github.com/zackcore10/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2769-find-the-maximum-achievable-number](https://github.com/zackcore10/leetcode-solutions/tree/master/2769-find-the-maximum-achievable-number) |
+| [2894-divisible-and-non-divisible-sums-difference](https://github.com/zackcore10/leetcode-solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Dynamic Programming
 |  |
 | ------- |
