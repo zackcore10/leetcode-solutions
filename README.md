@@ -10,6 +10,7 @@ My LeetCode solutions in Java
 | [0094-binary-tree-inorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0225-implement-stack-using-queues](https://github.com/zackcore10/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0402-remove-k-digits](https://github.com/zackcore10/leetcode-solutions/tree/master/0402-remove-k-digits) |
 ## Tree
 |  |
@@ -164,6 +165,7 @@ My LeetCode solutions in Java
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/zackcore10/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0387-first-unique-character-in-a-string](https://github.com/zackcore10/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 ## Database
 |  |
@@ -171,4 +173,8 @@ My LeetCode solutions in Java
 | [0175-combine-two-tables](https://github.com/zackcore10/leetcode-solutions/tree/master/0175-combine-two-tables) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/zackcore10/leetcode-solutions/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0627-swap-sex-of-employees](https://github.com/zackcore10/leetcode-solutions/tree/master/0627-swap-sex-of-employees) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/zackcore10/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
