@@ -68,6 +68,7 @@ My LeetCode solutions in Java
 | [0066-plus-one](https://github.com/zackcore10/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/zackcore10/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/zackcore10/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0258-add-digits](https://github.com/zackcore10/leetcode-solutions/tree/master/0258-add-digits) |
 | [0343-integer-break](https://github.com/zackcore10/leetcode-solutions/tree/master/0343-integer-break) |
 | [2235-add-two-integers](https://github.com/zackcore10/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2769-find-the-maximum-achievable-number](https://github.com/zackcore10/leetcode-solutions/tree/master/2769-find-the-maximum-achievable-number) |
@@ -146,6 +147,7 @@ My LeetCode solutions in Java
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/zackcore10/leetcode-solutions/tree/master/0258-add-digits) |
 | [0867-transpose-matrix](https://github.com/zackcore10/leetcode-solutions/tree/master/0867-transpose-matrix) |
 ## Sorting
 |  |
@@ -177,4 +179,8 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/zackcore10/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/zackcore10/leetcode-solutions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
