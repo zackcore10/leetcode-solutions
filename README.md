@@ -59,6 +59,7 @@ My LeetCode solutions in Java
 | [0136-single-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/zackcore10/leetcode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/zackcore10/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/zackcore10/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/zackcore10/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/zackcore10/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -195,6 +196,7 @@ My LeetCode solutions in Java
 | [0001-two-sum](https://github.com/zackcore10/leetcode-solutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/zackcore10/leetcode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/zackcore10/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/zackcore10/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/zackcore10/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/zackcore10/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
@@ -234,4 +236,8 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/zackcore10/leetcode-solutions/tree/master/0169-majority-element) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/zackcore10/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
