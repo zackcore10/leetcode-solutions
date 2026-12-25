@@ -110,6 +110,7 @@ My LeetCode solutions in Java
 | [0344-reverse-string](https://github.com/zackcore10/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/zackcore10/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0402-remove-k-digits](https://github.com/zackcore10/leetcode-solutions/tree/master/0402-remove-k-digits) |
+| [0771-jewels-and-stones](https://github.com/zackcore10/leetcode-solutions/tree/master/0771-jewels-and-stones) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -168,6 +169,7 @@ My LeetCode solutions in Java
 | ------- |
 | [0001-two-sum](https://github.com/zackcore10/leetcode-solutions/tree/master/0001-two-sum) |
 | [0387-first-unique-character-in-a-string](https://github.com/zackcore10/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0771-jewels-and-stones](https://github.com/zackcore10/leetcode-solutions/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/zackcore10/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
