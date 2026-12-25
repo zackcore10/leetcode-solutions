@@ -57,6 +57,7 @@ My LeetCode solutions in Java
 | [0118-pascals-triangle](https://github.com/zackcore10/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/zackcore10/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/zackcore10/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/zackcore10/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/zackcore10/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -153,6 +154,7 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/zackcore10/leetcode-solutions/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/zackcore10/leetcode-solutions/tree/master/0190-reverse-bits) |
 ## Greedy
 |  |
@@ -180,6 +182,7 @@ My LeetCode solutions in Java
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/zackcore10/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/zackcore10/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/zackcore10/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -188,6 +191,7 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/zackcore10/leetcode-solutions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/zackcore10/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/zackcore10/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/zackcore10/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
@@ -196,6 +200,7 @@ My LeetCode solutions in Java
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/zackcore10/leetcode-solutions/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/zackcore10/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/zackcore10/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Queue
@@ -222,4 +227,8 @@ My LeetCode solutions in Java
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0226-invert-binary-tree) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/zackcore10/leetcode-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
