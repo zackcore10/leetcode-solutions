@@ -54,6 +54,7 @@ My LeetCode solutions in Java
 | [0035-search-insert-position](https://github.com/zackcore10/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/zackcore10/leetcode-solutions/tree/master/0066-plus-one) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0118-pascals-triangle](https://github.com/zackcore10/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/zackcore10/leetcode-solutions/tree/master/0283-move-zeroes) |
@@ -93,6 +94,7 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/zackcore10/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/zackcore10/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0338-counting-bits](https://github.com/zackcore10/leetcode-solutions/tree/master/0338-counting-bits) |
 | [0343-integer-break](https://github.com/zackcore10/leetcode-solutions/tree/master/0343-integer-break) |
 ## Memoization
