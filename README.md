@@ -16,6 +16,7 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
@@ -31,6 +32,7 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
@@ -45,6 +47,7 @@ My LeetCode solutions in Java
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/zackcore10/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/zackcore10/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/zackcore10/leetcode-solutions/tree/master/0066-plus-one) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0136-single-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0136-single-number) |
 | [0485-max-consecutive-ones](https://github.com/zackcore10/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/zackcore10/leetcode-solutions/tree/master/0704-binary-search) |
@@ -127,6 +130,7 @@ My LeetCode solutions in Java
 ## Divide and Conquer
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0190-reverse-bits](https://github.com/zackcore10/leetcode-solutions/tree/master/0190-reverse-bits) |
 ## Greedy
 |  |
@@ -139,6 +143,7 @@ My LeetCode solutions in Java
 ## Binary Search Tree
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/zackcore10/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/zackcore10/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Matrix
