@@ -38,6 +38,7 @@ My LeetCode solutions in Java
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/zackcore10/leetcode-solutions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/zackcore10/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/zackcore10/leetcode-solutions/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/zackcore10/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
@@ -157,6 +158,7 @@ My LeetCode solutions in Java
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/zackcore10/leetcode-solutions/tree/master/0001-two-sum) |
 | [0387-first-unique-character-in-a-string](https://github.com/zackcore10/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/zackcore10/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
