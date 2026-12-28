@@ -65,6 +65,7 @@ My LeetCode solutions in Java
 | [0283-move-zeroes](https://github.com/zackcore10/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/zackcore10/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/zackcore10/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
+| [0506-relative-ranks](https://github.com/zackcore10/leetcode-solutions/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/zackcore10/leetcode-solutions/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/zackcore10/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/zackcore10/leetcode-solutions/tree/master/0682-baseball-game) |
@@ -195,6 +196,7 @@ My LeetCode solutions in Java
 | [0217-contains-duplicate](https://github.com/zackcore10/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/zackcore10/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0506-relative-ranks](https://github.com/zackcore10/leetcode-solutions/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/zackcore10/leetcode-solutions/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/zackcore10/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/zackcore10/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -250,4 +252,8 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/zackcore10/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0506-relative-ranks](https://github.com/zackcore10/leetcode-solutions/tree/master/0506-relative-ranks) |
 <!---LeetCode Topics End-->
