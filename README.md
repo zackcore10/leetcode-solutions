@@ -65,6 +65,7 @@ My LeetCode solutions in Java
 | [0283-move-zeroes](https://github.com/zackcore10/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/zackcore10/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/zackcore10/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
+| [0628-maximum-product-of-three-numbers](https://github.com/zackcore10/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/zackcore10/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/zackcore10/leetcode-solutions/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/zackcore10/leetcode-solutions/tree/master/0867-transpose-matrix) |
@@ -93,6 +94,7 @@ My LeetCode solutions in Java
 | [0258-add-digits](https://github.com/zackcore10/leetcode-solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0268-missing-number) |
 | [0343-integer-break](https://github.com/zackcore10/leetcode-solutions/tree/master/0343-integer-break) |
+| [0628-maximum-product-of-three-numbers](https://github.com/zackcore10/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [2235-add-two-integers](https://github.com/zackcore10/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2769-find-the-maximum-achievable-number](https://github.com/zackcore10/leetcode-solutions/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/zackcore10/leetcode-solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
@@ -191,6 +193,7 @@ My LeetCode solutions in Java
 | [0217-contains-duplicate](https://github.com/zackcore10/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/zackcore10/leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/zackcore10/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0628-maximum-product-of-three-numbers](https://github.com/zackcore10/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/zackcore10/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/zackcore10/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Hash Table
