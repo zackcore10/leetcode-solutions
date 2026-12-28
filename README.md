@@ -12,6 +12,7 @@ My LeetCode solutions in Java
 | [0145-binary-tree-postorder-traversal](https://github.com/zackcore10/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/zackcore10/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0402-remove-k-digits](https://github.com/zackcore10/leetcode-solutions/tree/master/0402-remove-k-digits) |
+| [0682-baseball-game](https://github.com/zackcore10/leetcode-solutions/tree/master/0682-baseball-game) |
 ## Tree
 |  |
 | ------- |
@@ -64,6 +65,7 @@ My LeetCode solutions in Java
 | [0283-move-zeroes](https://github.com/zackcore10/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/zackcore10/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/zackcore10/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
+| [0682-baseball-game](https://github.com/zackcore10/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/zackcore10/leetcode-solutions/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/zackcore10/leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/zackcore10/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -180,6 +182,7 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/zackcore10/leetcode-solutions/tree/master/0258-add-digits) |
+| [0682-baseball-game](https://github.com/zackcore10/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/zackcore10/leetcode-solutions/tree/master/0867-transpose-matrix) |
 ## Sorting
 |  |
